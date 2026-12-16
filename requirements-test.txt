@@ -5,5 +5,5 @@
 # 3.13). The integration tests in tests/test_climate_temperature.py load the
 # component inside a real HA instance and need it; the pure-logic preset tests
 # do not. ruff is pinned for reproducible lint.
-pytest-homeassistant-custom-component==0.13.316
+pytest-homeassistant-custom-component==0.13.375
 ruff==0.15.13
