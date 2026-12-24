@@ -6,4 +6,4 @@
 # component inside a real HA instance and need it; the pure-logic preset tests
 # do not. ruff is pinned for reproducible lint.
 pytest-homeassistant-custom-component==0.13.316
-ruff==0.15.13
+ruff==0.17.8
